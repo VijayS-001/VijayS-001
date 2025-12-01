@@ -1,4 +1,5 @@
 ## Hi there 👋
+I am an AI and Data Science engineer developing expertise in machine learning, deep learning, and data analytics, focused on creating reliable, production-ready models and continuously strengthening my technical foundation through practical projects, research work, and modern development tools.
 
 <!--
 **VijayS-001/VijayS-001** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
