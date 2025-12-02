@@ -12,7 +12,7 @@
 
 - 📫 How to reach me **vijaysagina20@gmail.com**
 
-- ⚡ Fun fact **Most of my projects started as Real Time experiments in Google Colab and somehow turned into full machine-learning systems because I kept “just testing one more upcoming idea's.”**
+- ⚡ Fun fact **Most of my projects started as Real Time experiments in Google Colab and somehow turned into full machine-learning systems because I kept “just testing on more upcoming idea's.”**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
